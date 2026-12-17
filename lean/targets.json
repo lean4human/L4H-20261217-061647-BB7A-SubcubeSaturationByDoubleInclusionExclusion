@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831",
-      "source": {
-        "revision": "a0560cd0b3585fcb559d39401db95f872296c5ad",
-        "path": "README.md",
-        "sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
-        "authors": [
-          "Natasha Morrison",
-          "Jonathan A. Noel",
-          "Alex Scott"
-        ],
-        "locator": "Open Problem Garden, node 60002, Discussion, minimum subcube saturation",
-        "prior_credit": "The Garden asks for the general minimum. Morrison, Noel and Scott establish the order of growth. The finite sum is proposed here."
-      },
       "reading": {
         "en": {
           "statement": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph.",
@@ -37,7 +23,45 @@
           "title": "用有限求和计算子立方体饱和数",
           "value": "对边子集和删边后的副本族作二重求和，逐维计算最小值。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At equal dimensions deleting one edge suffices and two missing edges cannot work. Eventual bounds may start beyond that dimension.",
+        "correspondence": {
+          "conclusion": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph.",
+          "correspondence": "Even matching growth rates leave the finite values undetermined. Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "definitions": "Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all edge sets of copies of $Q_m$ in $Q_d$ as $\\mathcal C$. A copy is an injective map of vertices that preserves edges. Write $N=|E|$, $b=2^N+1$ and $\\mathcal D_U=\\{C\\setminus U:C\\in\\mathcal C,\\ |C\\cap U|\\le1\\}$. Define $Z=\\sum_{U\\subseteq E}(-b)^{|U|}\\sum_{A\\subseteq\\mathcal D_U}(-1)^{|A|}(1+b)^{|(E\\setminus U)\\setminus\\bigcup A|}$ and $R=N-\\lfloor\\log_b |Z|\\rfloor$.",
+          "reviewer": "site-review-aVMI5NTC9_m5Wq17zklyW9sPRsZUdV1mqIW_wE1xJUs",
+          "scope": "For fixed U the inner inclusion-exclusion sums over retained sets outside U avoiding each trace. Forced edges are present, each free edge gives one plus b and each edge in U is absent and weighs b. Avoiding the traces means the set is free and every edge of U can be added separately without creating a forbidden copy. Summing signs over subsets of these addable edges cancels every free set except the saturated ones. Each survivor contributes b to the power of its number of missing edges. Greedy extension gives a survivor. Their number is smaller than b, so the leading exponent gives the largest number of missing edges. The formula requires no search for an unknown threshold.",
+          "source_statement": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph."
+        },
+        "dependencies": "Finite sets, cardinality and elementary arithmetic. The sum uses signed integers and the integer part of the logarithm in the specified base.",
+        "domains": "Finite binary cubes and all injective copies of the smaller cube. The smaller dimension is at least two.",
+        "evidence": {
+          "audit_sha256": "56d03901cc44015e772d817e103d6f25cd1227dc4e8c9ce8be384d57631678d6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4f49f7cd4f3fdd99dc5da11f8eddeaf0908890369fb14f25e473279b2530f029"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-a0560cd0b3585fcb559d39401db95f872296c5ad",
+        "reviewer": "site-review-aVMI5NTC9_m5Wq17zklyW9sPRsZUdV1mqIW_wE1xJUs",
+        "source_sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
+        "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831"
+      },
+      "source": {
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, minimum subcube saturation",
+        "path": "README.md",
+        "prior_credit": "The Garden asks for the general minimum. Morrison, Noel and Scott establish the order of growth. The finite sum is proposed here.",
+        "revision": "a0560cd0b3585fcb559d39401db95f872296c5ad",
+        "sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421"
+      },
+      "state": "ready",
+      "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831"
     }
   }
 }

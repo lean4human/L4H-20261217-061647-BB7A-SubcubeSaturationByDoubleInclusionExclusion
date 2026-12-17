@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "两维数相同时，自身恒等映射给出整个宿主图。",
+      "clause": "copy",
+      "conclusion": "任意保边嵌入给出一个禁图，取像去重不改变禁图包含关系。",
+      "definitions": "取每条边在顶点单射下的无序像，再收集所有边像。",
+      "dependencies": "有限集取像逐条处理边，判定子集只要求保边。",
+      "hypotheses": "单射使两个端点始终不同，要求所有像边属于宿主。",
+      "nonvacuity": "维数足够时补零固定其余坐标就给出保边单射。",
+      "quantifiers": "对禁用立方体的每个顶点映到宿主的所有函数筛选。",
+      "scope_and_credit": "与普通子图饱和的禁图约定一致，没有诱导性限制。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "同维时禁图必用尽宿主边，饱和图恰缺一边。",
+      "clause": "dimension",
+      "conclusion": "在全体非平凡维数对上给出各自最少边数。",
+      "definitions": "顶点基数由各自维数决定，相邻条件为仅一位不同。",
+      "dependencies": "单射把不同边映为不同边，同维时由有限等势得满射。",
+      "hypotheses": "禁图维数至多等于宿主，保证存在保边嵌入。",
+      "nonvacuity": "二维禁图可嵌入三维的六个面，每面都是一个四圈。",
+      "quantifiers": "同时量化宿主维数及从二到宿主维数的禁图维数。",
+      "scope_and_credit": "固定维数的渐近估计无法给出这些逐维数值。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "二维唯一四圈有四种三边解，底数十七，和为六十八，答案为三。",
+      "clause": "value",
+      "conclusion": "剩余各项为底数的缺边数次幂，最高次数对应最少保留边数。",
+      "definitions": "内层删去碰到指定缺边至多一次的各禁图的迹，外层对指定缺边集容斥。",
+      "dependencies": "解的总数至多为二的边数次幂，小于底数，取整数对数不会进位。",
+      "hypotheses": "对固定无禁图边集，可单独安全补入的缺边任取子集，符号和仅在空族时为一。",
+      "nonvacuity": "所有禁图含边，空图可贪心加边至极大，故总和严格为正。",
+      "quantifiers": "最小值要求存在一个见证，并与每个饱和边集比较。",
+      "scope_and_credit": "页面问最小边数，二重有限和由投稿提出，原论文没有此计算式。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4f49f7cd4f3fdd99dc5da11f8eddeaf0908890369fb14f25e473279b2530f029",
+  "repository": "lean4human/L4H-20261217-061647-BB7A-SubcubeSaturationByDoubleInclusionExclusion",
+  "reviewer_operation": "site-review-aVMI5NTC9_m5Wq17zklyW9sPRsZUdV1mqIW_wE1xJUs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "页面询问逐维最小值。对任一保边单射取得像边集以枚举子图副本，再用外层消去尚能安全添边的候选，内层消去禁图迹。最终整数的最高次数给出缺边数最大值，包含达到性和全称下界。",
+  "source_digest": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
+  "target_id": "proposition"
+}
