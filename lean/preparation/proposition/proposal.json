@@ -1,0 +1,89 @@
+{
+  "clauses": [
+    {
+      "excerpt": "sub-hypercubes",
+      "id": "copy",
+      "lean_fragment": "copy600 f ⊆ cube600 d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Q_d",
+      "id": "dimension",
+      "lean_fragment": "cube600 d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "saturation number",
+      "id": "value",
+      "lean_fragment": "eval600 (cube600 d) (subs600 d m)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-a0560cd0b3585fcb559d39401db95f872296c5ad",
+  "reading": {
+    "en": {
+      "contribution": "A double sum over edge sets and reduced copies evaluates the minimum at each dimension.",
+      "credit": "The Garden asks for the general minimum. Morrison, Noel and Scott establish the order of growth. The finite sum is proposed here.",
+      "motivation": "Even matching growth rates leave the finite values undetermined.",
+      "statement": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph.",
+      "title": "Exact subcube saturation by a finite sum"
+    },
+    "zh": {
+      "contribution": "对边子集和删边后的副本族作二重求和，逐维计算最小值。",
+      "credit": "原页询问一般最小值。Morrison、Noel 和 Scott 给出增长阶。这里提出有限求和公式。",
+      "motivation": "同阶的渐近界仍不能给出每个维数的数值。",
+      "statement": "对 $2\\le m\\le d$，证明 $\\operatorname{sat}(Q_d,Q_m)=R$，包括达到性及对一切饱和图成立的下界。",
+      "title": "用有限求和计算子立方体饱和数"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-061647-BB7A-SubcubeSaturationByDoubleInclusionExclusion",
+  "review_scope": {
+    "boundary_cases": "At equal dimensions deleting one edge suffices and two missing edges cannot work. Eventual bounds may start beyond that dimension.",
+    "correspondence": {
+      "conclusion": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph.",
+      "correspondence": "Even matching growth rates leave the finite values undetermined. Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+      "definitions": "Map both endpoints of each edge of the smaller cube and require every resulting edge to belong to the host. The host vertex set stays fixed even for isolated vertices. Only single additions to the original graph count.",
+      "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. The cube $Q_d$ has binary words of length $d$ as vertices and edges between words differing in exactly one coordinate. Take all edge sets of copies of $Q_m$ in $Q_d$ as $\\mathcal C$. A copy is an injective map of vertices that preserves edges. Write $N=|E|$, $b=2^N+1$ and $\\mathcal D_U=\\{C\\setminus U:C\\in\\mathcal C,\\ |C\\cap U|\\le1\\}$. Define $Z=\\sum_{U\\subseteq E}(-b)^{|U|}\\sum_{A\\subseteq\\mathcal D_U}(-1)^{|A|}(1+b)^{|(E\\setminus U)\\setminus\\bigcup A|}$ and $R=N-\\lfloor\\log_b |Z|\\rfloor$.",
+      "reviewer": "site-review-aVMI5NTC9_m5Wq17zklyW9sPRsZUdV1mqIW_wE1xJUs",
+      "scope": "For fixed U the inner inclusion-exclusion sums over retained sets outside U avoiding each trace. Forced edges are present, each free edge gives one plus b and each edge in U is absent and weighs b. Avoiding the traces means the set is free and every edge of U can be added separately without creating a forbidden copy. Summing signs over subsets of these addable edges cancels every free set except the saturated ones. Each survivor contributes b to the power of its number of missing edges. Greedy extension gives a survivor. Their number is smaller than b, so the leading exponent gives the largest number of missing edges. The formula requires no search for an unknown threshold.",
+      "source_statement": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph."
+    },
+    "dependencies": "Finite sets, cardinality and elementary arithmetic. The sum uses signed integers and the integer part of the logarithm in the specified base.",
+    "domains": "Finite binary cubes and all injective copies of the smaller cube. The smaller dimension is at least two.",
+    "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+    "preparer": "site-publication-a0560cd0b3585fcb559d39401db95f872296c5ad",
+    "reviewer": "site-review-aVMI5NTC9_m5Wq17zklyW9sPRsZUdV1mqIW_wE1xJUs",
+    "source_sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
+    "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Natasha Morrison",
+      "Jonathan A. Noel",
+      "Alex Scott"
+    ],
+    "locator": "Open Problem Garden, node 60002, Discussion, minimum subcube saturation",
+    "path": "README.md",
+    "prior_credit": "The Garden asks for the general minimum. Morrison, Noel and Scott establish the order of growth. The finite sum is proposed here.",
+    "revision": "a0560cd0b3585fcb559d39401db95f872296c5ad",
+    "sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421"
+  },
+  "source_digest": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
+  "sources": {
+    "README.md": {
+      "sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Pi\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.Data.Finset.Union\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Nat.Log\n\nabbrev V600 (d : ℕ) := Fin d → Bool\nabbrev G600 (d : ℕ) := Finset (Finset (V600 d))\n\ndef cube600 (d : ℕ) : G600 d :=\n  Finset.univ.biUnion fun u : V600 d =>\n    (Finset.univ.filter fun v : V600 d =>\n      (Finset.univ.filter fun i => u i ≠ v i).card = 1).image fun v => {u,v}\n\ndef sat600 {α : Type} [DecidableEq α] (E : Finset α)\n    (C : Finset (Finset α)) (F : Finset α) : Prop :=\n  F ⊆ E ∧ (∀ c ∈ C, ¬ c ⊆ F) ∧\n    ∀ e ∈ E, e ∉ F → ∃ c ∈ C, c ⊆ insert e F\n\ndef exact600 {α : Type} [DecidableEq α] (E : Finset α)\n    (C : Finset (Finset α)) (r : ℕ) : Prop :=\n  (∃ F, sat600 E C F ∧ F.card = r) ∧ ∀ F, sat600 E C F → r ≤ F.card\n\ndef copy600 {m d : ℕ} (f : V600 m → V600 d) : G600 d :=\n  (cube600 m).image fun e => e.image f\n\ndef subs600 (d m : ℕ) : Finset (G600 d) :=\n  (Finset.univ.filter fun f : V600 m → V600 d =>\n    (∀ i j, f i = f j → i = j) ∧ copy600 f ⊆ cube600 d).image copy600\n\ndef eval600 {α : Type} [DecidableEq α] (E : Finset α)\n    (C : Finset (Finset α)) : ℕ :=\n  let b : ℕ := 2^E.card + 1\n  let Z : ℤ := ∑ U ∈ E.powerset,\n    let D := (C.filter fun c => (c ∩ U).card ≤ 1).image fun c => c \\ U\n    (-1 : ℤ)^U.card * (b : ℤ)^U.card *\n      ∑ A ∈ D.powerset, (-1 : ℤ)^A.card * (1+(b : ℤ))^((E \\ U) \\ A.biUnion id).card\n  E.card - Nat.log b Z.natAbs\n\ndef wishpool_target_prop : Prop :=\n  ∀ d m : ℕ, 2 ≤ m → m ≤ d →\n    exact600 (cube600 d) (subs600 d m) (eval600 (cube600 d) (subs600 d m))",
+    "state": "preparing",
+    "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831"
+  },
+  "target_id": "proposition"
+}
