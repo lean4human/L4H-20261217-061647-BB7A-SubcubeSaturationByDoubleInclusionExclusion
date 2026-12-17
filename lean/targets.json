@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB7A-SubcubeSaturationByDoubleInclusionExclusion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "75f245c916b525c51c6dedc4de1ebc7b810cfe7094ed47beee53602745a38831",
+      "source": {
+        "revision": "a0560cd0b3585fcb559d39401db95f872296c5ad",
+        "path": "README.md",
+        "sha256": "9bc03d97b9ad436c4b27a7f60d5202af750881414564a988e55f72cb97a0d421",
+        "authors": [
+          "Natasha Morrison",
+          "Jonathan A. Noel",
+          "Alex Scott"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, minimum subcube saturation",
+        "prior_credit": "The Garden asks for the general minimum. Morrison, Noel and Scott establish the order of growth. The finite sum is proposed here."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $2\\le m\\le d$, prove that $\\operatorname{sat}(Q_d,Q_m)=R$, including attainment and a lower bound for every saturated graph.",
+          "title": "Exact subcube saturation by a finite sum",
+          "value": "A double sum over edge sets and reduced copies evaluates the minimum at each dimension."
+        },
+        "zh": {
+          "statement": "对 $2\\le m\\le d$，证明 $\\operatorname{sat}(Q_d,Q_m)=R$，包括达到性及对一切饱和图成立的下界。",
+          "title": "用有限求和计算子立方体饱和数",
+          "value": "对边子集和删边后的副本族作二重求和，逐维计算最小值。"
+        }
+      }
+    }
+  }
 }
